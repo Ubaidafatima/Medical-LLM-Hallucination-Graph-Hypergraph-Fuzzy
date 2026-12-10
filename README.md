@@ -473,3 +473,11 @@ Department of Mathematics
 NED University of Engineering and Technology  
 Karachi, Pakistan  
 Email: ubaida@neduet.edu.pk
+
+## Research Software & Commercial Availability
+
+A packaged, executable edition of this research framework is available through Agensi for AI researchers and developers.
+
+[![Available on Agensi](https://img.shields.io/badge/Available%20on-Agensi-2563EB)](https://www.agensi.io/skills/medgraph-fuzzy-ai-llm-hallucination-risk-analyzer)
+
+The original research code remains openly accessible for scientific reproducibility.
